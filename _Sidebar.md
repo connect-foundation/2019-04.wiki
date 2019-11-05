@@ -1,3 +1,6 @@
+💡아이디어 기획서
+- [코코드]()
+
 🏛 Ground Role
 - [팀의 문화](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%8F%9B-Ground-Role)
 
