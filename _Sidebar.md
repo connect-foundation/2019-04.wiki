@@ -1,1 +1,1 @@
-데일리 스크럼
+[데일리 스크럼](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)
