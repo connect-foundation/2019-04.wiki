@@ -1,4 +1,4 @@
-💡아이디어 기획서
+💡 아이디어 기획서
 - [코코드](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%92%A1%EC%95%84%EC%9D%B4%EB%94%94%EC%96%B4-%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 🏛 Ground Role
