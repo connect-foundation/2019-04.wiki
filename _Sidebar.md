@@ -4,9 +4,16 @@
 - [아이디어 기획서](https://github.com/connect-foundation/2019-04/wiki/💡-아이디어-기획서)
 - [화면 기획서](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
 
-🏛 Ground Role
+🏛 규칙
 - [팀의 문화](https://github.com/connect-foundation/2019-04/wiki/🏛-팀의-문화)
 - [개발 도구와 환경](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%8F%9B-%EA%B0%9C%EB%B0%9C-%EB%8F%84%EA%B5%AC%EC%99%80-%ED%99%98%EA%B2%BD)
+- [Git flow & CI/CD](https://github.com/connect-foundation/2019-04/wiki)
+
+📋 Style Guides
+- [커밋 스타일 가이드](https://github.com/connect-foundation/2019-04/wiki)
+- [이슈 템플릿](https://github.com/connect-foundation/2019-04/wiki)
+- [스크럼 템플릿](https://github.com/connect-foundation/2019-04/wiki)
+- [PR 템플릿](https://github.com/connect-foundation/2019-04/wiki)
 
 📝 데일리 스크럼
 - [1주차](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-week1)
