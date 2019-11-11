@@ -1,8 +1,8 @@
 - [home](https://github.com/connect-foundation/2019-04/wiki)
 
-💡 기획서
-- [아이디어](https://github.com/connect-foundation/2019-04/wiki/💡-아이디어-기획서)
-- [화면](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
+💡 기획
+- [아이디어 기획서](https://github.com/connect-foundation/2019-04/wiki/💡-아이디어-기획서)
+- [화면 기획서](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
 
 🏛 Ground Role
 - [팀의 문화](https://github.com/connect-foundation/2019-04/wiki/🏛-팀의-문화)
