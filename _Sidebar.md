@@ -1,5 +1,3 @@
-- [home](https://github.com/connect-foundation/2019-04/wiki)
-
 💡 기획
 - [아이디어 기획서](https://github.com/connect-foundation/2019-04/wiki/💡-아이디어-기획서)
 - [화면 기획서](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
@@ -15,7 +13,7 @@
 - [스크럼 템플릿](https://github.com/connect-foundation/2019-04/wiki)
 - [PR 템플릿](https://github.com/connect-foundation/2019-04/wiki)
 
-스프린트
+🔖 스프린트
 - [1주차](https://github.com/connect-foundation/2019-04/wiki/스프린트-week1)
 
 📝 데일리 스크럼
