@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/XUxOdtE.png)
 
 💡 기획
-- [아이디어 기획서](https://github.com/connect-foundation/2019-04/wiki/💡-아이디어-기획서)
+- [아이디어 기획서](https://docs.google.com/document/d/16-Ieck2WCiAVWE29scSr4cQcoftFipeSt95HbH0-Fck/edit#heading=h.n181b9r53b5h)
 - [화면 기획서](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
 
 🏛 규칙
