@@ -10,6 +10,7 @@
 - [Git flow & CI/CD](https://github.com/connect-foundation/2019-04/wiki/Git-flow-&-CI-CD)
 
 📋 Style Guides
+- [템플릿 저장소](https://github.com/connect-foundation/2019-04/wiki)
 - [커밋 스타일](https://github.com/connect-foundation/2019-04/wiki/커밋-스타일-가이드)
 - [이슈](https://github.com/connect-foundation/2019-04/wiki/%EC%9D%B4%EC%8A%88-%EA%B0%80%EC%9D%B4%EB%93%9C)
 - [스크럼 템플릿](https://github.com/connect-foundation/2019-04/wiki)
