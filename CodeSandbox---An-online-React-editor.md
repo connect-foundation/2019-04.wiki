@@ -1,5 +1,5 @@
 ###### 2017.4.13 - ✏️Ives van Hoorne
-# [CodeSandbox - 온라인 리액트 편집기 🏖](https://codesandbox.io/post/codesandbox-an-online-react-editor)
+# [CodeSandbox - An online React editor 🏖](https://codesandbox.io/post/codesandbox-an-online-react-editor)
 
 일주일 전에 이미, BasbUrrsma와 나는 react 기반의 프로젝트 공유에 중점을 둔 온라인 코드 편집기인 CodeSandbox를 출시했다. 반응은 기대 이상이었다. 이미 1500개 이상의 샌드박스(프로젝트)가 생성되었고, 280명 이상의 사용자가 github를 통해 로그인했다.
 
