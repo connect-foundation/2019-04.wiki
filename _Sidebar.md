@@ -28,6 +28,9 @@
 - [6주차](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-week6)
 - [7주차](https://github.com/connect-foundation/2019-04/wiki/%F0%9F%93%9D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC-week7)
 
+📄 회의록
+-  [회의록](https://github.com/connect-foundation/2019-04/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
+
 🔥 기술공유
 - [webpck](https://github.com/connect-foundation/2019-04/wiki/bundling!)
 - [codesandbox blog](https://github.com/connect-foundation/2019-04/wiki/CodeSandbox-blog)
