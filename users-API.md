@@ -1,10 +1,8 @@
-# user API
-
 ## - URI
 
-| Method | URI                | feat         |
-| ------ | ------------------ | -------------|
-| GET    | /api/v1/user/login | 로그인         |
+| Method | URI                 | Feat         |
+| ------ | ------------------- | -------------|
+| GET    | /api/v1/users/login | 로그인         |
 
 
 ### - 로그인
@@ -16,7 +14,7 @@
 #### URI
 
 ```
-GET /api/v1/user/login
+GET /api/v1/users/login
 ```
 
 #### Request
