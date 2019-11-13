@@ -1,8 +1,6 @@
-# projects API
-
 ## - URI
 
-| Method | URI                          | feat          |
+| Method | URI                          | Feat          |
 | ------ | ---------------------------- | --------------|
 | GET    | /api/v1/projects?user_id=    | 프로젝트 목록 조회 |
 | POST   | /api/v1/projects             | 프로젝트 생성     |
