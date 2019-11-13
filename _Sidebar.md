@@ -50,13 +50,13 @@
 </details>
 
 <details>
-    <summary> 회의록 📄</summary>
+    <summary>회의록 📄</summary>
 
  [회의록](https://github.com/connect-foundation/2019-04/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 </details>
 
 <details>
-    <summary> 기술공유 🔥</summary>
+    <summary>기술공유 🔥</summary>
 
 - [webpck](https://github.com/connect-foundation/2019-04/wiki/bundling!)
 - [codesandbox blog](https://github.com/connect-foundation/2019-04/wiki/CodeSandbox-blog)
