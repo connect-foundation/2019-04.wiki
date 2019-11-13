@@ -1,7 +1,8 @@
 프로젝트의 특성에 맞게 branch와 CI/CD 전략을 세웠습니다.
 
 ## cocode git flow
-![cocode git flow](https://user-images.githubusercontent.com/30258523/68749889-4f85d300-0642-11ea-9384-ddc25017a2b6.png)
+![cocode git flow](https://user-images.githubusercontent.com/30258523/68757488-59620300-064f-11ea-8182-252b37c25e82.png)
+
 
 ## CI/CD flow
 ![CI/CD flow](https://user-images.githubusercontent.com/30258523/68750050-9c69a980-0642-11ea-975e-76889c87b68e.png)
