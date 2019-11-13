@@ -18,7 +18,7 @@
 <details>
     <summary>API 문서 🧑🏻‍💻</summary>
 
-- [사용자 API](https://github.com/connect-foundation/2019-04/wiki/userss-API)
+- [사용자 API](https://github.com/connect-foundation/2019-04/wiki/users-API)
 - [프로젝트 API](https://github.com/connect-foundation/2019-04/wiki/projects-API)
 - [파일 API](https://github.com/connect-foundation/2019-04/wiki/files-API)
 </details>
