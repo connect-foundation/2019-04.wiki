@@ -1,8 +1,6 @@
-# files API
-
 ## - URI
 
-| Method | URI                    | feat    |
+| Method | URI                    | Feat    |
 | ------ | ---------------------- | --------|
 | POST   | /api/v1/files          | 파일 생성 |
 | GET    | /api/v1/files/:file_id | 파일 조회 |
