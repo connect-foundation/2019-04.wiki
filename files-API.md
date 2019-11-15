@@ -1,58 +1,22 @@
 ## - URI
 
-| Method | URI                    | Feat    |
-| ------ | ---------------------- | --------|
-| POST   | /api/v1/files          | 파일 생성 |
-| GET    | /api/v1/files/:file_id | 파일 조회 |
-| PUT    | /api/v1/files/:file_id | 파일 수정 |
-| DELETE | /api/v1/files/:file_id | 파일 삭제 |
+| Method | URI                                      | Feat    |
+| ------ | ---------------------------------------- | --------|
+| POST   | /api/projects/:project_id/files          | 파일 생성 |
+| PATCH  | /api/projects/:project_id/files/:file_id | 파일 수정 |
+| DELETE | /api/projects/:project_id/files/:file_id | 파일 삭제 |
 
 
 ### - 파일 생성
 
 #### 시나리오
 
-1. 프로젝트 아이디를 body에 담아 보낸다.
+1. projet_id 값으로 식별하여 해당 프로젝트에 파일을 추가한다.
 
 #### URI
 
 ```
-POST /api/v1/files 
-```
-
-#### Request
-
-```
-{}
-```
-
-#### Response
-
-```
-200 : Ok
-{
-    "status": "SUCCESS",
-}
-```
-
-```
-400 : Bad Request
-{
-    "status": "FAIL",
-    "message": ""
-}
-```
-
-### - 파일 조회
-
-#### 시나리오
-
-1. file_id 값으로 해당 파일을 식별하여 조회한다.
-
-#### URI
-
-```
-GET /api/v1/files/:file_id
+POST /api/projects/:project_id/files 
 ```
 
 #### Request
@@ -88,7 +52,7 @@ GET /api/v1/files/:file_id
 #### URI
 
 ```
-PUT /api/v1/files/:file_id
+PATCH /api/projects/:project_id/files/:file_id
 ```
 
 #### Request
@@ -124,7 +88,7 @@ PUT /api/v1/files/:file_id
 #### URI
 
 ```
-DELETE /api/v1/files/:file_id
+DELETE /api/projects/:project_id/files/:file_id
 ```
 
 #### Request
