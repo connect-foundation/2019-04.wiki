@@ -1,48 +1,12 @@
 ## - URI
 
-| Method | URI                          | Feat          |
-| ------ | ---------------------------- | --------------|
-| GET    | /api/v1/projects?user_id=    | 프로젝트 목록 조회 |
-| POST   | /api/v1/projects             | 프로젝트 생성     |
-| GET    | /api/v1/projects/:project_id | 프로젝트 정보 조회 |
-| PUT    | /api/v1/projects/:project_id | 프로젝트 정보 수정 |
-| DELETE | /api/v1/projects/:project_id | 프로젝트 삭제     |
+| Method | URI                       | Feat          |
+| ------ | ------------------------- | --------------|
+| POST   | /api/projects             | 프로젝트 생성     |
+| GET    | /api/projects/:project_id | 프로젝트 정보 조회 |
+| PATCH  | /api/projects/:project_id | 프로젝트 수정     |
+| DELETE | /api/projects/:project_id | 프로젝트 삭제     |
 
-
-### - 프로젝트 목록 조회
-
-#### 시나리오
-
-1. 쿼리 스트링의 `user_id` 을 github `username` 값으로 하여, 사용자별로 사용자의 프로젝트를 필터링한다.
-
-#### URI
-
-```
-GET /api/v1/projects?user_id=
-```
-
-#### Request
-
-```
-{}
-```
-
-#### Response
-
-```
-200 : Ok
-{
-    "status": "SUCCESS",
-}
-```
-
-```
-400 : Bad Request
-{
-    "status": "FAIL",
-    "message": ""
-}
-```
 
 ### - 프로젝트 생성
 
@@ -53,7 +17,7 @@ GET /api/v1/projects?user_id=
 #### URI
 
 ```
-POST /api/v1/projects
+POST /api/projects 
 ```
 
 #### Request
@@ -88,7 +52,7 @@ POST /api/v1/projects
 #### URI
 
 ```
-GET /api/v1/projects/:project_id 
+GET /api/projects/:project_id 
 ```
 
 #### Request
@@ -123,7 +87,7 @@ GET /api/v1/projects/:project_id
 #### URI
 
 ```
-PUT /api/v1/projects/:project_id 
+PATCH /api/projects/:project_id 
 ```
 
 #### Request
@@ -158,7 +122,7 @@ PUT /api/v1/projects/:project_id
 #### URI
 
 ```
-DELETE /api/v1/projects/:project_id 
+DELETE /api/projects/:project_id 
 ```
 
 #### Request
