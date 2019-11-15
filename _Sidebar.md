@@ -65,7 +65,7 @@
 
 <details>
     <summary>기술공유 🔥</summary>
-
+- [2주차 기술공유](https://github.com/connect-foundation/2019-04/wiki/bundling!)
 - [webpck](https://github.com/connect-foundation/2019-04/wiki/bundling!)
 - [codesandbox blog](https://github.com/connect-foundation/2019-04/wiki/CodeSandbox-blog)
 </details>
