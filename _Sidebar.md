@@ -5,6 +5,7 @@
 
 - [아이디어 기획서](https://docs.google.com/document/d/16-Ieck2WCiAVWE29scSr4cQcoftFipeSt95HbH0-Fck/edit#heading=h.n181b9r53b5h)
 - [화면 기획서](https://docs.google.com/presentation/d/1nwaKznh34UdTg-3oet3_H2C2KrC-8omVMnQDbewmlOA/edit)
+- [화면 기획서 - 상세](https://xd.adobe.com/view/d3e72407-e848-443f-7bcd-4654ae695de3-a5d6/)
 - [인프라 구성도](https://github.com/connect-foundation/2019-04/wiki/인프라-구성도)
 </details>
 
