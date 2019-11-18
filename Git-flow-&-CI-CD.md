@@ -5,7 +5,8 @@
 
 
 ## CI/CD flow
-![CI/CD flow](https://user-images.githubusercontent.com/30258523/68919538-d60ef180-07b5-11ea-9263-e41c27973ce6.png)
+![CI/CD flow](https://user-images.githubusercontent.com/30258523/69030963-4e76ec00-0a1c-11ea-8a1b-324c2b1aaf6e.png)
+
 
 1. 개발자가 작업을 수행하고 PR을 보냅니다.
 2. Travis CI server에 CI/CD 요청을 보냅니다.
