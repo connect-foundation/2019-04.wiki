@@ -8,7 +8,7 @@
 - [화면 기획서 - 상세](https://xd.adobe.com/view/d3e72407-e848-443f-7bcd-4654ae695de3-a5d6/)
 - [인프라 구성도](https://github.com/connect-foundation/2019-04/wiki/인프라-구성도)
 </details>
-
+- [DB 설계](https://github.com/connect-foundation/2019-04/wiki/DB-modeling)
 <details>
     <summary>규칙 🏛</summary>
 
@@ -59,6 +59,7 @@
     <summary>오늘의 회고 ⚾️</summary>
 
 - [2주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-week2)
+- [3주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-week3)
 </details>
 
 <details>
