@@ -79,5 +79,7 @@
 - [webpck](https://github.com/connect-foundation/2019-04/wiki/bundling!)
 - [codesandbox blog](https://github.com/connect-foundation/2019-04/wiki/CodeSandbox-blog)
 - [3주차 기술공유 자료](https://drive.google.com/file/d/1gv7nyyct1bdyvUeRxhiV9zIWDRKiqVVX/view?usp=sharing)
+- [Babel 일기](https://github.com/connect-foundation/2019-04/wiki/Babel-일기)
+
 </details>
 
