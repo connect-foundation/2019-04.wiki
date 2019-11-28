@@ -1,11 +1,11 @@
 ## - URI
 
-| Method | URI                       | Feat          |
-| ------ | ------------------------- | --------------|
-| POST   | /api/projects             | 프로젝트 생성     |
-| GET    | /api/projects/:project_id | 프로젝트 정보 조회 |
-| PATCH  | /api/projects/:project_id | 프로젝트 수정     |
-| DELETE | /api/projects/:project_id | 프로젝트 삭제     |
+| Method | URI                      | Feat           |
+| ------ | -------------------------| -------------- |
+| POST   | /api/projects            | 프로젝트 생성      |
+| GET    | /api/projects/:projectId | 프로젝트 정보 조회  |
+| PATCH  | /api/projects/:projectId | 프로젝트 수정      |
+| DELETE | /api/projects/:projectId | 프로젝트 삭제      |
 
 
 ### - 프로젝트 생성
@@ -32,15 +32,12 @@ POST /api/projects
 ```
 200 : Ok
 {
-    "status": "SUCCESS",
 }
 ```
 
 ```
 400 : Bad Request
 {
-    "status": "FAIL",
-    "message": ""
 }
 ```
 
@@ -48,12 +45,12 @@ POST /api/projects
 
 #### 시나리오
 
-1. `projec_id` 값으로 해당 프로젝트를 식별하여 정보를 조회한다.
+1. `projecId` 값으로 해당 프로젝트를 식별하여 정보를 조회한다.
 
 #### URI
 
 ```
-GET /api/projects/:project_id 
+GET /api/projects/:projectId 
 ```
 
 #### Request
@@ -67,15 +64,12 @@ GET /api/projects/:project_id
 ```
 200 : Ok
 {
-    "status": "SUCCESS",
 }
 ```
 
 ```
 400 : Bad Request
 {
-    "status": "FAIL",
-    "message": ""
 }
 ```
 
@@ -83,12 +77,12 @@ GET /api/projects/:project_id
 
 #### 시나리오
 
-1. `projec_id` 값으로 해당 프로젝트를 식별하여 정보를 수정한다.
+1. `projecId` 값으로 해당 프로젝트를 식별하여 정보를 수정한다.
 
 #### URI
 
 ```
-PATCH /api/projects/:project_id 
+PATCH /api/projects/:projectId 
 ```
 
 #### Request
@@ -102,15 +96,12 @@ PATCH /api/projects/:project_id
 ```
 200 : Ok
 {
-    "status": "SUCCESS",
 }
 ```
 
 ```
 400 : Bad Request
 {
-    "status": "FAIL",
-    "message": ""
 }
 ```
 
@@ -118,12 +109,12 @@ PATCH /api/projects/:project_id
 
 #### 시나리오
 
-1. `projec_id` 값으로 해당 프로젝트를 식별하여 정보를 삭제한다.
+1. `projecId` 값으로 해당 프로젝트를 식별하여 정보를 삭제한다.
 
 #### URI
 
 ```
-DELETE /api/projects/:project_id 
+DELETE /api/projects/:projectId 
 ```
 
 #### Request
@@ -137,14 +128,11 @@ DELETE /api/projects/:project_id
 ```
 200 : Ok
 {
-    "status": "SUCCESS",
 }
 ```
 
 ```
 400 : Bad Request
 {
-    "status": "FAIL",
-    "message": ""
 }
 ```
