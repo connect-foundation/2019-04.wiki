@@ -62,14 +62,12 @@ GET /api/projects/:projectId
 
 ```
 200 : Ok
-{
-}
+{}
 ```
 
 ```
 400 : Bad Request
-{
-}
+{}
 ```
 
 ### - 프로젝트 정보 수정
@@ -87,21 +85,32 @@ PATCH /api/projects/:projectId
 #### Request
 
 ```
-{}
+{
+    "name": "변경할 이름입니다.",
+    "description": "변경할 설명입니다.",
+}
 ```
 
 #### Response
 
 ```
 200 : Ok
-{
-}
+{}
 ```
 
 ```
-400 : Bad Request
-{
-}
+401 : Unauthorized
+{}
+```
+
+```
+403 : Forbidden
+{}
+```
+
+```
+404 : NotFound
+{}
 ```
 
 ### - 프로젝트 삭제 
@@ -126,15 +135,14 @@ DELETE /api/projects/:projectId
 
 ```
 200 : Ok
-{
-}
+{}
 ```
 
 ```
 400 : Bad Request
-{
-}
+{}
 ```
 
 참고
 https://restfulapi.net/resource-naming/
+https://code-maze.com/top-rest-api-best-practices/
