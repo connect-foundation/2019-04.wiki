@@ -135,3 +135,6 @@ DELETE /api/projects/:projectId
 {
 }
 ```
+
+참고
+https://restfulapi.net/resource-naming/
