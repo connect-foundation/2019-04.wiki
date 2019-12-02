@@ -44,6 +44,7 @@
 - [2주차 회고](https://github.com/connect-foundation/2019-04/wiki/스프린트-week1-회고)
 - [3주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week3)
 - [4주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week4)
+- [5주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week5)
 </details>
 
 <details>
