@@ -65,6 +65,7 @@
 - [2주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-week2)
 - [3주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-week3)
 - [4주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-week4)
+- [5주차](https://github.com/connect-foundation/2019-04/wiki/retrospect-Week5)
 </details>
 
 <details>
