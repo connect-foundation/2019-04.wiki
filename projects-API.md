@@ -95,7 +95,7 @@ PATCH /api/projects/:projectId
 
 ```
 200 : Ok
-{}
+{ /* 프로젝트 정보 */}
 ```
 
 ```
@@ -134,7 +134,7 @@ DELETE /api/projects/:projectId
 #### Response
 
 ```
-200 : Ok
+204 : No Content
 {}
 ```
 
