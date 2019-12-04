@@ -62,12 +62,102 @@ GET /api/projects/:projectId
 
 ```
 200 : Ok
-{}
+{
+    "name": "root",
+    "description": "directory",
+    "author": "YukJiSoo",
+    "files": [
+        {
+            "child": [
+                "5dd553be4561ae2bae9cb45f",
+                "5dd553be4561ae2bae9cb462"
+            ],
+            "_id": "5dd553be4561ae2bae9cb463",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "name": "root",
+            "type": "directory",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.385Z",
+            "updatedAt": "2019-12-04T08:12:59.386Z"
+        },
+        {
+            "child": [
+                "5dd553be4561ae2bae9cb45d",
+                "5dd553be4561ae2bae9cb45e",
+                "5dd553be4561ae2bae9cb461"
+            ],
+            "_id": "5dd553be4561ae2bae9cb45f",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "name": "src",
+            "type": "directory",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.387Z",
+            "updatedAt": "2019-12-04T08:12:59.387Z"
+        },
+        {
+            "child": [],
+            "_id": "5dd553be4561ae2bae9cb45d",
+            "name": "index.js",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "type": "js",
+            "contents": "const { useState } = React;\n\nfunction App() {\n\tconst [state, setState] = useState(\"Cocode\");\n\n\treturn(\n\t\t<>\n\t\t\t<h1>Hi! {state}</h1>\n\t\t</>\n\t)\n}\n\nReactDOM.render(<App />, document.getElementById(\"coconut-root\"));\n",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.387Z",
+            "updatedAt": "2019-12-04T08:12:59.387Z"
+        },
+        {
+            "child": [],
+            "_id": "5dd553be4561ae2bae9cb45e",
+            "name": "Apple.js",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "type": "js",
+            "contents": "function Apple() {\n\treturn(\n\t\t<>\n\t\t\t<h1>Apple!</h1>\n\t\t</>\n\t)\n}\n\nexport default Apple;\n",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.388Z",
+            "updatedAt": "2019-12-04T08:12:59.388Z"
+        },
+        {
+            "child": [
+                "5dd553be4561ae2bae9cb460"
+            ],
+            "_id": "5dd553be4561ae2bae9cb461",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "name": "Component",
+            "type": "directory",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.388Z",
+            "updatedAt": "2019-12-04T08:12:59.388Z"
+        },
+        {
+            "child": [],
+            "_id": "5dd553be4561ae2bae9cb460",
+            "name": "Banana.js",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "type": "js",
+            "contents": "function Banana() {\n\treturn(\n\t\t<>\n\t\t\t<h1>Banana!</h1>\n\t\t</>\n\t)\n}\n\nexport default Banana;\n",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.388Z",
+            "updatedAt": "2019-12-04T08:12:59.388Z"
+        },
+        {
+            "child": [],
+            "_id": "5dd553be4561ae2bae9cb462",
+            "name": "package.json",
+            "projectId": "5dd61901353f4858e1b5a9d0",
+            "type": "npm",
+            "contents": "{\n  \"name\": \"new\",\n  \"version\": \"1.0.0\",\n  \"description\": \"\",\n  \"keywords\": [],\n  \"main\": \"src/index.js\",\n  \"dependencies\": {\n    \"react\": \"16.8.6\",\n    \"react-dom\": \"16.8.6\",\n    \"react-scripts\": \"3.0.1\"\n  },\n  \"devDependencies\": {\n    \"typescript\": \"3.3.3\"\n  },\n  \"scripts\": {\n    \"start\": \"react-scripts start\",\n    \"build\": \"react-scripts build\",\n    \"test\": \"react-scripts test --env=jsdom\",\n    \"eject\": \"react-scripts eject\"\n  },\n  \"browserslist\": [\">0.2%\", \"not dead\", \"not ie <= 11\", \"not op_mini all\"]\n}\n",
+            "__v": 0,
+            "createdAt": "2019-12-04T08:12:59.388Z",
+            "updatedAt": "2019-12-04T08:12:59.388Z"
+        }
+    ]
+}
 ```
 
-```
+```bash
 400 : Bad Request
 {}
+
 ```
 
 ### - 프로젝트 정보 수정
