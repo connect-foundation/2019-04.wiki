@@ -33,7 +33,7 @@ POST /api/projects/:project_id/files
 #### Response
 
 ```
-200 : Ok
+201 : Ok
 {}
 ```
 
@@ -58,24 +58,24 @@ PATCH /api/projects/:project_id/files/:file_id
 #### Request
 
 ```
-{}
+{
+	"contents": 내용 변경시
+	"name": 이름 변경시
+	"newParentId": 파일 위치 변경시
+	"oldParentId": 파일 위치 변경시
+}
 ```
 
 #### Response
 
 ```
 200 : Ok
-{
-    "status": "SUCCESS",
-}
+{}
 ```
 
 ```
 400 : Bad Request
-{
-    "status": "FAIL",
-    "message": ""
-}
+{}
 ```
 
 ### - 파일 삭제
@@ -94,22 +94,19 @@ DELETE /api/projects/:project_id/files/:file_id
 #### Request
 
 ```
-{}
+{
+    "parentId": 삭제할 파일의 부모 디렉토리 id
+}
 ```
 
 #### Response
 
 ```
-200 : Ok
-{
-    "status": "SUCCESS",
-}
+204 : Ok
+{}
 ```
 
 ```
 400 : Bad Request
-{
-    "status": "FAIL",
-    "message": ""
-}
+{}
 ```
