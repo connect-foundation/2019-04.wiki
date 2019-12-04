@@ -21,25 +21,25 @@ POST /api/projects/:project_id/files
 
 #### Request
 
-```
-{}
+```js
+{
+	"parentId": 부모 디렉토리의 id,
+	"name": 파일 이름,
+	"type": 파일 타입,
+	"contents": 파일 내용(디렉토리 타입인 경우 필요없음)
+}
 ```
 
 #### Response
 
 ```
 200 : Ok
-{
-    "status": "SUCCESS",
-}
+{}
 ```
 
 ```
 400 : Bad Request
-{
-    "status": "FAIL",
-    "message": ""
-}
+{}
 ```
 
 ### - 파일 수정
