@@ -25,6 +25,7 @@
 - [사용자 API](https://github.com/connect-foundation/2019-04/wiki/users-API)
 - [프로젝트 API](https://github.com/connect-foundation/2019-04/wiki/projects-API)
 - [파일 API](https://github.com/connect-foundation/2019-04/wiki/files-API)
+- [디펜던시 API](https://github.com/connect-foundation/2019-04/wiki/api-dependency)
 </details>
 
 <details>
