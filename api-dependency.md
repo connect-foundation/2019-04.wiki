@@ -2,7 +2,7 @@
 
 | Method | URI                           | Feat          |
 | ------ | ----------------------------- | ------------- |
-| GET    | api/dependency/search?name=uuid | 디펜던시 검색     |
+| GET    | api/dependency/search?name= | 디펜던시 검색     |
 
 ### - 디펜던시 검색
 
