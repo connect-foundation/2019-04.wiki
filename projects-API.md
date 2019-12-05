@@ -22,7 +22,7 @@ POST /api/projects
 
 #### Request
 
-```
+```json
 {
     "_id": "5de8fe595eb3afd1df503585",
     "name": "react template",
