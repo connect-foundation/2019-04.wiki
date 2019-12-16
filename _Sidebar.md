@@ -47,6 +47,7 @@
 - [4주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week4)
 - [5주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week5)
 - [6주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week6)
+- [7주차](https://github.com/connect-foundation/2019-04/wiki/Sprint-week7)
 </details>
 
 <details>
