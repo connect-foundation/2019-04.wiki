@@ -11,4 +11,4 @@
 1. 개발자가 작업을 수행하고 PR을 보냅니다.
 2. Travis CI server에 CI/CD 요청을 보냅니다.
 3. 빌드와 테스트가 성공적으로 수행되면 Docker Hub에 새로운 image를 배포합니다.
-4. 실제 가동 중인 서버에서 새로운 docker image를 내려받아 최신화하도록 합니다.
+4. 실제 가동 중인 서버에서 새로 배포된 docker image를 pull 받고 배포를 마무리 합니다.
